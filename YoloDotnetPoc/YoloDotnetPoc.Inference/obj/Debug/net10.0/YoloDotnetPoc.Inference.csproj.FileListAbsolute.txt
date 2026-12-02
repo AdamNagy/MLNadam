@@ -1,0 +1,13 @@
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\bin\Debug\net10.0\YoloDotnetPoc.Inference.deps.json
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\bin\Debug\net10.0\YoloDotnetPoc.Inference.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\bin\Debug\net10.0\YoloDotnetPoc.Inference.pdb
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.csproj.AssemblyReference.cache
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.AssemblyInfoInputs.cache
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.AssemblyInfo.cs
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.csproj.CoreCompileInputs.cache
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\refint\YoloDotnetPoc.Inference.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotnetPoc.Inference.pdb
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\ref\YoloDotnetPoc.Inference.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.Inference\obj\Debug\net10.0\YoloDotn.967BE934.Up2Date

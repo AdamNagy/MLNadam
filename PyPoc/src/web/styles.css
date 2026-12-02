@@ -1,0 +1,174 @@
+:root {
+  color-scheme: light dark;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+[hidden] {
+  display: none;
+}
+
+body {
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+}
+
+main {
+  max-width: 52rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+h1, h2, header p {
+  margin: 0;
+}
+
+form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .5rem;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid GrayText;
+  border-radius: .75rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+label[for="file"] {
+  margin-top: .5rem;
+}
+
+input, select, button {
+  max-width: 100%;
+  font: inherit;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: start;
+  gap: .5rem;
+}
+
+.actions {
+  display: flex;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+
+#training-job {
+  display: block;
+  width: 100%;
+}
+
+#training-log {
+  max-height: 18rem;
+  overflow: auto;
+  padding: .75rem;
+  border: 1px solid GrayText;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+select, button {
+  padding: .5rem .75rem;
+  border-radius: .375rem;
+}
+
+button {
+  justify-self: start;
+  margin-top: .5rem;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+  background: #1857b6;
+  color: white;
+  border: 1px solid transparent;
+}
+
+.workspace-tabs {
+  display: flex;
+  gap: .5rem;
+  margin: 1.5rem 0;
+  border-bottom: 1px solid GrayText;
+  padding-bottom: .5rem;
+}
+
+.workspace-tabs button[aria-selected="false"] {
+  background: ButtonFace;
+  color: ButtonText;
+  border: 1px solid GrayText;
+}
+
+.workspace-tabs button[aria-selected="true"] {
+  font-weight: 700;
+}
+
+#status:empty {
+  margin: 0;
+}
+
+#export-status:empty {
+  position: absolute;
+}
+
+#export:not(:disabled) {
+  background: ButtonFace;
+  color: ButtonText;
+  border: 1px solid GrayText;
+}
+
+figure {
+  margin: 1rem 0;
+}
+
+.image-stage {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#overlay rect {
+  fill: none;
+  stroke: #43ff9e;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+#overlay circle {
+  fill: #ffce47;
+  stroke: #10251c;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+#overlay text {
+  fill: white;
+  stroke: #10251c;
+  stroke-width: 4;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font-weight: 700;
+}
+
+figcaption {
+  margin-top: .5rem;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,11 @@
+.venv
+venv
+__pycache__
+*.pyc
+.git
+models
+onnx-models
+runs
+testImages
+datasets
+training-runs

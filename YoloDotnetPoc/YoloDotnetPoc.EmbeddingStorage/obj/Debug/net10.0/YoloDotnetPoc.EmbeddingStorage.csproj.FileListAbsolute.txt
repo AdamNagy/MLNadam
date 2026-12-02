@@ -1,0 +1,13 @@
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\bin\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.deps.json
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\bin\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\bin\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.pdb
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.csproj.AssemblyReference.cache
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.AssemblyInfoInputs.cache
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.AssemblyInfo.cs
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.csproj.CoreCompileInputs.cache
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\refint\YoloDotnetPoc.EmbeddingStorage.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotnetPoc.EmbeddingStorage.pdb
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\ref\YoloDotnetPoc.EmbeddingStorage.dll
+C:\Users\adam.nagy\source\repos\YoloDotnetPoc\YoloDotnetPoc.EmbeddingStorage\obj\Debug\net10.0\YoloDotn.6D297B60.Up2Date

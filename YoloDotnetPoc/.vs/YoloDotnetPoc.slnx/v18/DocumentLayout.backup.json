@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9569290-B040-1F19-350F-38BA5F2409E1}|YoloDotnetPoc.EmbeddingStorage.Tests\\YoloDotnetPoc.EmbeddingStorage.Tests.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.embeddingstorage.tests\\embeddingstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9569290-B040-1F19-350F-38BA5F2409E1}|YoloDotnetPoc.EmbeddingStorage.Tests\\YoloDotnetPoc.EmbeddingStorage.Tests.csproj|solutionrelative:yolodotnetpoc.embeddingstorage.tests\\embeddingstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.inference\\results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|solutionrelative:yolodotnetpoc.inference\\results.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.inference\\poseestimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|solutionrelative:yolodotnetpoc.inference\\poseestimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.inference\\objectdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|solutionrelative:yolodotnetpoc.inference\\objectdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.inference\\inferencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|solutionrelative:yolodotnetpoc.inference\\inferencemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.inference\\imageclassifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B52CD14F-BB69-08CE-6E91-AE2371ECF26A}|YoloDotnetPoc.Inference\\YoloDotnetPoc.Inference.csproj|solutionrelative:yolodotnetpoc.inference\\imageclassifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CB17BD-94FF-77C1-4B4A-0A76451BEC34}|YoloDotnetPoc.EmbeddingStorage\\YoloDotnetPoc.EmbeddingStorage.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.embeddingstorage\\embeddingstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CB17BD-94FF-77C1-4B4A-0A76451BEC34}|YoloDotnetPoc.EmbeddingStorage\\YoloDotnetPoc.EmbeddingStorage.csproj|solutionrelative:yolodotnetpoc.embeddingstorage\\embeddingstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CB17BD-94FF-77C1-4B4A-0A76451BEC34}|YoloDotnetPoc.EmbeddingStorage\\YoloDotnetPoc.EmbeddingStorage.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.embeddingstorage\\embedding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40CB17BD-94FF-77C1-4B4A-0A76451BEC34}|YoloDotnetPoc.EmbeddingStorage\\YoloDotnetPoc.EmbeddingStorage.csproj|solutionrelative:yolodotnetpoc.embeddingstorage\\embedding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40CB17BD-94FF-77C1-4B4A-0A76451BEC34}|YoloDotnetPoc.EmbeddingStorage\\YoloDotnetPoc.EmbeddingStorage.csproj|c:\\users\\adam.nagy\\.nuget\\packages\\sqlite-vec\\0.1.7-alpha.2.1\\contentfiles\\cs\\netstandard2.0\\vector\\vector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA7055E7-DAD5-C044-A872-16AA84DDD3A0}|YoloDotnetPoc.Inference.Tests\\YoloDotnetPoc.Inference.Tests.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc.inference.tests\\inferencetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA7055E7-DAD5-C044-A872-16AA84DDD3A0}|YoloDotnetPoc.Inference.Tests\\YoloDotnetPoc.Inference.Tests.csproj|solutionrelative:yolodotnetpoc.inference.tests\\inferencetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98051BFA-7EE4-3C1A-15A3-7553E937AB5C}|YoloDotnetPoc\\YoloDotnetPoc.csproj|c:\\users\\adam.nagy\\source\\repos\\yolodotnetpoc\\yolodotnetpoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98051BFA-7EE4-3C1A-15A3-7553E937AB5C}|YoloDotnetPoc\\YoloDotnetPoc.csproj|solutionrelative:yolodotnetpoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmbeddingStoreTests.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.EmbeddingStorage.Tests\\EmbeddingStoreTests.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.EmbeddingStorage.Tests\\EmbeddingStoreTests.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.EmbeddingStorage.Tests\\EmbeddingStoreTests.cs",
+              "RelativeToolTip": "YoloDotnetPoc.EmbeddingStorage.Tests\\EmbeddingStoreTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:03:25.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PoseEstimator.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\PoseEstimator.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.Inference\\PoseEstimator.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\PoseEstimator.cs",
+              "RelativeToolTip": "YoloDotnetPoc.Inference\\PoseEstimator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:57:02.134Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ObjectDetector.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\ObjectDetector.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.Inference\\ObjectDetector.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\ObjectDetector.cs",
+              "RelativeToolTip": "YoloDotnetPoc.Inference\\ObjectDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:57:00.882Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmbeddingStore.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.EmbeddingStorage\\EmbeddingStore.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.EmbeddingStorage\\EmbeddingStore.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.EmbeddingStorage\\EmbeddingStore.cs",
+              "RelativeToolTip": "YoloDotnetPoc.EmbeddingStorage\\EmbeddingStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:53:28.668Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Embedding.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.EmbeddingStorage\\Embedding.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.EmbeddingStorage\\Embedding.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.EmbeddingStorage\\Embedding.cs",
+              "RelativeToolTip": "YoloDotnetPoc.EmbeddingStorage\\Embedding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:53:20.472Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vector.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\.nuget\\packages\\sqlite-vec\\0.1.7-alpha.2.1\\contentFiles\\cs\\netstandard2.0\\Vector\\Vector.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\sqlite-vec\\0.1.7-alpha.2.1\\contentFiles\\cs\\netstandard2.0\\Vector\\Vector.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\.nuget\\packages\\sqlite-vec\\0.1.7-alpha.2.1\\contentFiles\\cs\\netstandard2.0\\Vector\\Vector.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\sqlite-vec\\0.1.7-alpha.2.1\\contentFiles\\cs\\netstandard2.0\\Vector\\Vector.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:53:12.425Z",
+              "EditorCaption": " [Read Only]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImageClassifier.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\ImageClassifier.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.Inference\\ImageClassifier.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\ImageClassifier.cs",
+              "RelativeToolTip": "YoloDotnetPoc.Inference\\ImageClassifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T10:35:13.827Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InferenceTests.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference.Tests\\InferenceTests.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.Inference.Tests\\InferenceTests.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference.Tests\\InferenceTests.cs",
+              "RelativeToolTip": "YoloDotnetPoc.Inference.Tests\\InferenceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T10:35:33.987Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Results.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\Results.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.Inference\\Results.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\Results.cs",
+              "RelativeToolTip": "YoloDotnetPoc.Inference\\Results.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T10:35:28.156Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InferenceModel.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\InferenceModel.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc.Inference\\InferenceModel.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc.Inference\\InferenceModel.cs",
+              "RelativeToolTip": "YoloDotnetPoc.Inference\\InferenceModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T10:35:19.958Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc\\Program.cs",
+              "RelativeDocumentMoniker": "YoloDotnetPoc\\Program.cs",
+              "ToolTip": "C:\\Users\\adam.nagy\\source\\repos\\YoloDotnetPoc\\YoloDotnetPoc\\Program.cs",
+              "RelativeToolTip": "YoloDotnetPoc\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T09:44:08.958Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

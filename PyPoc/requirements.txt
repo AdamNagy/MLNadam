@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+ultralytics
+python-multipart
+onnx>=1.12,<2
+psutil

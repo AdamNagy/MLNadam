@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PyPoc Model Tester</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/navigation.js" defer></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/training.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PyPoc Model Tester</h1>
+      <p>Test YOLO models and fine-tune classifiers on your own images.</p>
+    </header>
+
+    <div class="workspace-tabs" role="tablist" aria-label="Model workspace">
+      <button id="predict-tab" type="button" role="tab" aria-selected="true"
+        aria-controls="predict-panel">Predict</button>
+      <button id="train-tab" type="button" role="tab" aria-selected="false"
+        aria-controls="train-panel" tabindex="-1">Train</button>
+    </div>
+
+    <section id="predict-panel" role="tabpanel" aria-labelledby="predict-tab">
+      <h2>Predict</h2>
+      <p>Run detection, classification, or pose estimation on an image, or export a model to ONNX.</p>
+    <form id="predict-form">
+      <label for="model">Model</label>
+      <select id="model" name="model_name" aria-describedby="model-hint" required disabled>
+        <option value="">Loading models...</option>
+      </select>
+      <small id="model-hint">Detection finds objects, classification labels the image, and pose estimation marks keypoints.</small>
+      <button id="export" type="button" hidden disabled>Export to ONNX</button>
+      <small id="export-status" role="status"></small>
+
+      <label for="file">Image</label>
+      <input id="file" name="file" type="file" accept="image/*" required>
+      <button id="run" type="submit" disabled>Run prediction</button>
+    </form>
+
+    <p id="status" role="status"></p>
+    <figure id="preview" hidden>
+      <div class="image-stage">
+        <img id="image" alt="Selected image">
+        <svg id="overlay" aria-hidden="true" preserveAspectRatio="none"></svg>
+      </div>
+      <figcaption id="filename"></figcaption>
+    </figure>
+
+    <section id="results" aria-labelledby="results-title" hidden>
+      <h2 id="results-title">Detections</h2>
+      <ul id="result-list"></ul>
+      <ol id="classification-list" hidden></ol>
+    </section>
+    </section>
+
+    <section id="train-panel" role="tabpanel" aria-labelledby="train-tab" hidden>
+      <h2 id="training-title">Train a classifier</h2>
+      <p>Fine-tune a pretrained classifier on labeled images. One CPU job runs at a time.</p>
+      <form id="training-form">
+        <label for="training-model">Base classifier</label>
+        <select id="training-model" required disabled>
+          <option value="">Loading classifiers...</option>
+        </select>
+
+        <label for="training-dataset">Dataset</label>
+        <select id="training-dataset" aria-describedby="dataset-info" required disabled>
+          <option value="">Loading datasets...</option>
+        </select>
+        <small id="dataset-info">Place images and labels.json in datasets/&lt;name&gt;/.</small>
+
+        <label for="training-epochs">Epochs</label>
+        <input id="training-epochs" type="number" min="1" max="100" value="20" required>
+        <label for="training-size">Image size</label>
+        <input id="training-size" type="number" min="32" max="512" step="32" value="224" required>
+        <label class="checkbox-label" for="training-head">
+          <input id="training-head" type="checkbox" checked>
+          Train only the classification head (freeze earlier layers)
+        </label>
+        <div class="actions">
+          <button id="training-start" type="submit" disabled>Start training</button>
+          <button id="training-refresh" type="button">Refresh datasets and runs</button>
+        </div>
+      </form>
+      <p id="training-message" role="status"></p>
+
+      <label for="training-job">Training run</label>
+      <select id="training-job" disabled><option value="">No runs yet</option></select>
+      <p id="training-status" role="status"></p>
+      <progress id="training-progress" hidden aria-label="Completed epochs"></progress>
+      <p id="training-metrics"></p>
+      <details id="training-log-panel" hidden>
+        <summary>Training log (latest output)</summary>
+        <pre id="training-log"></pre>
+      </details>
+
+      <form id="publish-form" hidden>
+        <label for="publish-name">New model name (without .pt)</label>
+        <input id="publish-name" pattern="[A-Za-z0-9][A-Za-z0-9_-]{0,63}" required>
+        <button id="publish-button" type="submit">Add to models</button>
+        <small>Publishing never replaces an existing model.</small>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="YoloDotnetPoc.EmbeddingStorage/YoloDotnetPoc.EmbeddingStorage.csproj" />
+  <Project Path="YoloDotnetPoc.ClothingExtraction.Tests/YoloDotnetPoc.ClothingExtraction.Tests.csproj" />
+  <Project Path="YoloDotnetPoc.ClothingExtraction/YoloDotnetPoc.ClothingExtraction.csproj" />
+  <Project Path="YoloDotnetPoc.EmbeddingStorage.Tests/YoloDotnetPoc.EmbeddingStorage.Tests.csproj" />
+  <Project Path="YoloDotnetPoc.Inference/YoloDotnetPoc.Inference.csproj" />
+  <Project Path="YoloDotnetPoc.Inference.Tests/YoloDotnetPoc.Inference.Tests.csproj" />
+  <Project Path="YoloDotnetPoc/YoloDotnetPoc.csproj" />
+</Solution>

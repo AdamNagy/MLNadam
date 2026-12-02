@@ -1,7 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Import Project="$(NuGetPackageRoot)sqlitepclraw.lib.e_sqlite3\3.53.3\buildTransitive\net9.0\SQLitePCLRaw.lib.e_sqlite3.targets" Condition="Exists('$(NuGetPackageRoot)sqlitepclraw.lib.e_sqlite3\3.53.3\buildTransitive\net9.0\SQLitePCLRaw.lib.e_sqlite3.targets')" />
-    <Import Project="$(NuGetPackageRoot)sqlite-vec\0.1.7-alpha.2.1\build\netstandard2.0\sqlite-vec.targets" Condition="Exists('$(NuGetPackageRoot)sqlite-vec\0.1.7-alpha.2.1\build\netstandard2.0\sqlite-vec.targets')" />
-  </ImportGroup>
-</Project>

@@ -1,7 +1,7 @@
 using SkiaSharp;
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.Inference;
 
-namespace YoloDotnetPoc.ClothingExtraction.Tests;
+namespace Nadam.YoloDotnet.ClothingExtraction.Tests;
 
 internal sealed class TestImages : IDisposable
 {

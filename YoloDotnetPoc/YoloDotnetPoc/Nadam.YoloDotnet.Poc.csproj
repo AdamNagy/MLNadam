@@ -8,8 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\YoloDotnetPoc.ClothingExtraction\YoloDotnetPoc.ClothingExtraction.csproj" />
-    <ProjectReference Include="..\YoloDotnetPoc.Inference\YoloDotnetPoc.Inference.csproj" />
+    <ProjectReference Include="..\YoloDotnetPoc.ClothingExtraction\Nadam.YoloDotnet.ClothingExtraction.csproj" />
+    <ProjectReference Include="..\YoloDotnetPoc.Inference\Nadam.YoloDotnetPoc.Inference.csproj" />
   </ItemGroup>
 
 </Project>

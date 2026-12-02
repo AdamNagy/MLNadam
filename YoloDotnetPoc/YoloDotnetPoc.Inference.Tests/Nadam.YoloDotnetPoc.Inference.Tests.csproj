@@ -12,6 +12,6 @@
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\YoloDotnetPoc.Inference\YoloDotnetPoc.Inference.csproj" />
+    <ProjectReference Include="..\YoloDotnetPoc.Inference\Nadam.YoloDotnetPoc.Inference.csproj" />
   </ItemGroup>
 </Project>

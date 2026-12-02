@@ -11,7 +11,4 @@
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
   </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\YoloDotnetPoc.EmbeddingStorage\YoloDotnetPoc.EmbeddingStorage.csproj" />
-  </ItemGroup>
 </Project>

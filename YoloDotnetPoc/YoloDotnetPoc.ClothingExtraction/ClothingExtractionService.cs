@@ -1,9 +1,9 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using SkiaSharp;
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.Inference;
 
-namespace YoloDotnetPoc.ClothingExtraction;
+namespace Nadam.YoloDotnet.ClothingExtraction;
 
 public sealed class ClothingExtractionService
 {

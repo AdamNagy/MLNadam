@@ -12,6 +12,6 @@
     <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\YoloDotnetPoc.ClothingExtraction\YoloDotnetPoc.ClothingExtraction.csproj" />
+    <ProjectReference Include="..\YoloDotnetPoc.ClothingExtraction\Nadam.YoloDotnet.ClothingExtraction.csproj" />
   </ItemGroup>
 </Project>

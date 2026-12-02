@@ -6,6 +6,8 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="SkiaSharp" Version="3.119.1" />
-    <ProjectReference Include="..\YoloDotnetPoc.Inference\YoloDotnetPoc.Inference.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\YoloDotnetPoc.Inference\Nadam.YoloDotnetPoc.Inference.csproj" />
   </ItemGroup>
 </Project>

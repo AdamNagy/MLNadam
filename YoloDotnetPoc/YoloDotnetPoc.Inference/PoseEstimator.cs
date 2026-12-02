@@ -1,7 +1,7 @@
 using SkiaSharp;
 using YoloDotNet.Enums;
 
-namespace YoloDotnetPoc.Inference;
+namespace Nadam.YoloDotnet.Inference;
 
 public sealed class PoseEstimator : IPoseEstimator, IDisposable
 {

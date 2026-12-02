@@ -1,9 +1,9 @@
 using System.Text.Json;
 using SkiaSharp;
 using Xunit;
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.Inference;
 
-namespace YoloDotnetPoc.ClothingExtraction.Tests;
+namespace Nadam.YoloDotnet.ClothingExtraction.Tests;
 
 public class ClothingExtractionServiceTests
 {

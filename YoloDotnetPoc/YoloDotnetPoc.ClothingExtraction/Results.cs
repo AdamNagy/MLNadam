@@ -1,6 +1,6 @@
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.Inference;
 
-namespace YoloDotnetPoc.ClothingExtraction;
+namespace Nadam.YoloDotnet.ClothingExtraction;
 
 public enum PoseKeyPointLayout { Coco17 }
 

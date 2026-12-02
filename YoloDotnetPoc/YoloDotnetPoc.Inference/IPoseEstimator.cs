@@ -1,4 +1,4 @@
-namespace YoloDotnetPoc.Inference;
+namespace Nadam.YoloDotnet.Inference;
 
 public interface IPoseEstimator
 {

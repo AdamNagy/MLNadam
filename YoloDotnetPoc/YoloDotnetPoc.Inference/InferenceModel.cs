@@ -5,7 +5,7 @@ using YoloDotNet.Enums;
 using YoloDotNet.ExecutionProvider.Cpu;
 using YoloDotNet.Models;
 
-namespace YoloDotnetPoc.Inference;
+namespace Nadam.YoloDotnet.Inference;
 
 internal sealed class InferenceModel : IDisposable
 {

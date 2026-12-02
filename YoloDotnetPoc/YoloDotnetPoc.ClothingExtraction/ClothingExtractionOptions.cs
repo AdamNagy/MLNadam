@@ -1,4 +1,4 @@
-namespace YoloDotnetPoc.ClothingExtraction;
+namespace Nadam.YoloDotnet.ClothingExtraction;
 
 public sealed record ClothingExtractionOptions
 {

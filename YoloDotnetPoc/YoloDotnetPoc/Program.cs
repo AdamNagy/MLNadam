@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using YoloDotnetPoc.ClothingExtraction;
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.ClothingExtraction;
+using Nadam.YoloDotnet.Inference;
 
 var inferenceCommand = args.Length == 3 && args[0] is "detect" or "pose" or "classify";
 var extractionCommand = args.Length == 4 && args[0] == "extract";

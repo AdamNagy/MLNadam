@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="YoloDotnetPoc.ClothingExtraction.Tests/Nadam.YoloDotnet.ClothingExtraction.Tests.csproj" />
+  <Project Path="YoloDotnetPoc.ClothingExtraction/Nadam.YoloDotnet.ClothingExtraction.csproj" />
+  <Project Path="YoloDotnetPoc.Inference.Tests/Nadam.YoloDotnetPoc.Inference.Tests.csproj" />
+  <Project Path="YoloDotnetPoc.Inference/Nadam.YoloDotnetPoc.Inference.csproj" />
+  <Project Path="YoloDotnetPoc/Nadam.YoloDotnet.Poc.csproj" />
+</Solution>

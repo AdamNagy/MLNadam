@@ -1,7 +1,7 @@
 using SkiaSharp;
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.Inference;
 
-namespace YoloDotnetPoc.ClothingExtraction;
+namespace Nadam.YoloDotnet.ClothingExtraction;
 
 internal static class ImageCropper
 {

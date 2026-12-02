@@ -1,7 +1,7 @@
 using Xunit;
-using YoloDotnetPoc.Inference;
+using Nadam.YoloDotnet.Inference;
 
-namespace YoloDotnetPoc.ClothingExtraction.Tests;
+namespace Nadam.YoloDotnet.ClothingExtraction.Tests;
 
 public class ClothingRegionCalculatorTests
 {

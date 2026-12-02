@@ -1,4 +1,4 @@
-namespace YoloDotnetPoc.Inference;
+namespace Nadam.YoloDotnet.Inference;
 
 public sealed record BoundingBox(int Left, int Top, int Right, int Bottom);
 

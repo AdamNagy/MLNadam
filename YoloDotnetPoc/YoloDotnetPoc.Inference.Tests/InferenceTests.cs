@@ -1,7 +1,6 @@
 using Xunit;
-using YoloDotnetPoc.Inference;
 
-namespace YoloDotnetPoc.Inference.Tests;
+namespace Nadam.YoloDotnet.Inference.Tests;
 
 public class InferenceTests
 {
